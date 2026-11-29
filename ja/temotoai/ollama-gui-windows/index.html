@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ollama の GUI（Windows）の選び方｜公式アプリで足りない人へ | TemotoAI</title>
+  <meta name="description" content="WindowsでOllamaを画面で使うときのGUIの選び方。公式アプリで足りるならそれで十分、という前提で、選ぶ観点とTemotoAIが向く人・向かない人を整理しました。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/temotoai/ollama-gui-windows/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/temotoai/ollama-gui-windows/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/temotoai/ollama-gui-windows/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/temotoai/ollama-gui-windows/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ollama の GUI（Windows）の選び方｜公式アプリで足りない人へ | TemotoAI">
+  <meta property="og:description" content="WindowsでOllamaを画面で使うときのGUIの選び方。公式アプリで足りるならそれで十分、という前提で、選ぶ観点とTemotoAIが向く人・向かない人を整理しました。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/temotoai/ollama-gui-windows/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../../activememo/">ActiveMemo</option>
+            <option value="../" selected>TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/temotoai/ollama-gui-windows/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">TemotoAI ガイド</p>
+        <h1>Ollama を Windows で使う GUI の選び方</h1>
+        <p class="lead">Ollama は、コマンドを打たなくても、画面でモデルを選んでチャットできるようになりました。そのうえで、どの GUI を選ぶか。まず公式アプリで足りるかを確かめ、足りないときに見る観点を整理します。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_ollama_gui_v1">Microsoft Storeで入手（無料）</a>
+          <a class="button button-secondary" href="#points">選ぶ観点を見る</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年11月29日</p>
+      <h2>まず、Ollama の公式アプリで足りるか</h2>
+      <p>Ollama には、Windows 向けのデスクトップアプリが含まれています。モデルを選んで会話するだけなら、これで足ります。最新の機能は <a href="https://ollama.com/download/windows">Ollama の公式サイト（英語）</a>で確認してください。公式アプリで足りる人は、別の GUI を入れる必要はありません。</p>
+      <h2 id="points">別の GUI を探すときの観点</h2>
+      <ul>
+        <li><strong>導入の手間</strong>: ブラウザで使う Web 画面（Open WebUI など）は、Docker や Python を使って動かす形が中心です。ブラウザ拡張（Page Assist など）や、デスクトップアプリ（AnythingLLM、Msty、TemotoAI など）もあります。各ツールの導入方法は、公式サイトで最新の情報を確認してください。</li>
+        <li><strong>日本語で使いやすいか</strong>: 画面の言葉、日本語の文面に合わせた使い方があるか。</li>
+        <li><strong>文書を読ませたいか</strong>: PDF や Word について質問したいなら、その機能があるか。</li>
+        <li><strong>会話がどこに保存され、どこに送られるか</strong>: 会話を PC の中だけに置きたいかどうか。</li>
+        <li><strong>PC に合うモデルを選べるか</strong>: GPU メモリが足りないモデルを入れると、遅くなったり動かなかったりします。</li>
+      </ul>
+      <h2>TemotoAI は何をするアプリか</h2>
+      <p>TemotoAI は、Ollama をつないで使う Windows 用のチャットアプリです（Microsoft Store から入れます）。Ollama は別に必要で、アプリの「セットアップ」が、導入から使い始めまでを順に案内します。</p>
+      <ul>
+        <li>PC のGPUメモリとメモリを調べて、軽量・標準・高品質の3つからおすすめを出し、ボタン一つで入れられます。</li>
+        <li>メール、返信、日報、議事録、要約、校正、翻訳などの用途テンプレートを、空欄を書き換えるだけで使えます（無料）。</li>
+        <li>会話は PC の中に保存され、題名や本文で検索できます。</li>
+        <li>テキスト系のファイル（.txt .md .csv .json など）を添付して質問できます（無料）。</li>
+        <li>PDF・Word・Excel を登録して質問する「文書チャット」は、Pro 版の機能です。</li>
+      </ul>
+      <h2>TemotoAI が向く人・向かない人</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">状況</th><th scope="col">おすすめ</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">モデルを選んで、ただ会話したい</th><td>Ollama の公式アプリで足ります</td></tr>
+          <tr><th scope="row">日本語の用途テンプレートで、文面作りを頼みたい</th><td>TemotoAI が向きます</td></tr>
+          <tr><th scope="row">どのモデルを入れればよいか、PC に合わせて決めてほしい</th><td>TemotoAI が向きます</td></tr>
+          <tr><th scope="row">PDF・Word・Excel について質問したい</th><td>TemotoAI の Pro 版が向きます。ほかにも、この機能を持つツールはあります</td></tr>
+          <tr><th scope="row">複数人で使う、サーバーに置く、細かく設定したい</th><td>TemotoAI は向きません。Web 画面型のツールを検討してください</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>TemotoAI にできないこと（先にお伝えします）</h2>
+      <div class="note-box app-limits">
+        <p><strong>ご利用前に</strong></p>
+        <ul>
+          <li>Windows 向けです。Mac・Linux・スマホでは使えません。</li>
+          <li>Ollama が別に必要です。モデルは数GB〜十数GBあり、最初に1回ダウンロードします。</li>
+          <li>AI の回答には誤りが含まれることがあります。重要な内容は、ご自身で確かめてください。</li>
+          <li>速さと動作は、PC の性能によって変わります。動作は、開発者の環境（GPUメモリ16GB・メモリ32GB）で確認しています。</li>
+        </ul>
+      </div>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>無料で使えますか？</h3>
+        <p>基本の機能は無料で、期限なしで使えます。Pro 版では、文書チャット・GPUの測定と最適化・自作テンプレート・会話の書き出し・モデル名の自由入力が加わります。</p>
+        <h3>会話はどこに送られますか？</h3>
+        <p>会話の内容を、開発者のサーバーに送ることはありません。会話を送る相手は、設定した接続先の Ollama（初期値はお使いのPC自身）だけで、接続先は PC 自身か LAN 内に限られます。</p>
+        <h3>Ollama は自分で入れるのですか？</h3>
+        <p>Microsoft Store 版は、アプリの案内に沿って、Ollama の公式サイトからご自身で入れます。アプリが Ollama のインストーラーを実行することはありません。</p>
+      </div>
+      <h2>関連ガイド</h2>
+      <ul>
+        <li><a href="../local-llm-model-vram/">ローカルLLMのモデルの選び方（GPUメモリ別の目安）</a></li>
+        <li><a href="../local-ai-pdf-chat/">ローカルAIでPDFに質問する方法</a></li>
+        <li><a href="../local-ai-confidential/">社外秘をChatGPTに入れたくないときの選択肢</a></li>
+        <li><a href="../">TemotoAIの機能を見る</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>まずは無料版で、いつもの文面作りを試す</h2>
+      <p>Microsoft Store から入れられます。無料版は期限なしです。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_ollama_gui_v1">Microsoft Storeで入手（無料）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">TemotoAI</a>
+        <a href="../../../en/temotoai/ollama-gui-windows/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

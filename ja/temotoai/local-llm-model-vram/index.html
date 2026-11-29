@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ローカルLLMのモデルの選び方｜GPUメモリ別の目安（Ollama・Windows） | TemotoAI</title>
+  <meta name="description" content="Ollamaで動かすモデルを、PCのGPUメモリ(VRAM)から選ぶ考え方と、軽量・標準・高品質の目安。目安は初期値で、実測ではない部分も正直に書いています。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/temotoai/local-llm-model-vram/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/temotoai/local-llm-model-vram/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/temotoai/local-llm-model-vram/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/temotoai/local-llm-model-vram/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ローカルLLMのモデルの選び方｜GPUメモリ別の目安（Ollama・Windows） | TemotoAI">
+  <meta property="og:description" content="Ollamaで動かすモデルを、PCのGPUメモリ(VRAM)から選ぶ考え方と、軽量・標準・高品質の目安。目安は初期値で、実測ではない部分も正直に書いています。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/temotoai/local-llm-model-vram/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../../activememo/">ActiveMemo</option>
+            <option value="../" selected>TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/temotoai/local-llm-model-vram/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">TemotoAI ガイド</p>
+        <h1>ローカルLLMのモデルの選び方：GPUメモリ別の目安</h1>
+        <p class="lead">ローカルでAIを動かすとき、いちばん効くのはGPUのメモリです。モデルがメモリに収まるかどうかで、速さも、動くかどうかも変わります。確かめ方と、選ぶときの目安をまとめました。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_model_vram_v1">Microsoft Storeで入手（無料）</a>
+          <a class="button button-secondary" href="#table">目安の表を見る</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年11月29日</p>
+      <h2>GPUメモリが効く理由</h2>
+      <p>一般に、モデルがGPUメモリに収まると速く、収まらないと遅くなったり、動かなかったりします。文脈（会話の長さ）を長くすると、使うメモリも増えます。モデルのサイズだけでなく、余裕を見て選ぶのが安全です。</p>
+      <h2>自分のPCのGPUメモリを確かめる</h2>
+      <ol>
+        <li>タスクマネージャーを開きます（Ctrl + Shift + Esc）。</li>
+        <li>「パフォーマンス」→「GPU」を選びます。</li>
+        <li>「専用GPUメモリ」の数字が、GPUメモリです。あわせて、メインメモリ（RAM）の容量も見ておきます。</li>
+      </ol>
+      <p>専用GPUがない（CPU内蔵のGPUだけの）PCでも、小さいモデルなら動かせますが、遅くなります。</p>
+      <h2 id="table">軽量・標準・高品質の目安</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col"></th><th scope="col">モデル（Ollama）</th><th scope="col">ダウンロード</th><th scope="col">GPUメモリ・メモリの目安</th><th scope="col">向く使い方</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">軽量</th><td>gemma3:4b（Gemma 3 4B）</td><td>約3.4GB</td><td>専用GPUが少なめ、またはなしでも動かせる（遅くなる）</td><td>簡単な作業。計算や、文章の書き換えの指示は苦手</td></tr>
+          <tr><th scope="row">標準</th><td>gemma4:12b（Gemma 4 12B）</td><td>約8GB</td><td>GPUメモリ12GB以上、メモリ16GB以上</td><td>ふだん使い。込み入った依頼にも</td></tr>
+          <tr><th scope="row">高品質</th><td>gemma4:26b（Gemma 4 26B）</td><td>約16〜19GB</td><td>GPUメモリ24GB以上、メモリ32GB以上</td><td>賢さ重視。足りないと遅くなる、動かない</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box app-limits">
+        <p><strong>この目安について（正直に）</strong></p>
+        <ul>
+          <li>表のGPUメモリの数字（12GB・24GB）は、開発者が決めた初期値です。すべてのPCで測ったものではありません。</li>
+          <li>開発者のPC（GPUメモリ16GB・メモリ32GB）で確認できているのは、軽量と標準です。高品質は、このPCでは目安に届かないため、十分に確認できていません。</li>
+          <li>モデルの利用条件（Gemmaなど）は、それぞれの配布元に従います。</li>
+        </ul>
+      </div>
+      <h2>TemotoAI なら、PC に合わせて自動でおすすめ</h2>
+      <p>TemotoAI は、PC のGPUメモリとメモリを調べて、上の3つからおすすめを出し、ボタン一つで入れられます。専用GPUがない場合、診断できない場合、接続先が別のPCの Ollama の場合は、動かないより遅いほうがよいため、軽量をおすすめします。おすすめと違うモデルに、あとから自由に切り替えられます。</p>
+      <p>（Ollama は別に必要です。アプリの「セットアップ」が導入を案内します。）</p>
+      <h2>TemotoAI にできないこと</h2>
+      <div class="note-box app-limits">
+        <ul>
+          <li>Windows 向けです。Ollama が別に必要です。</li>
+          <li>AI の回答には誤りが含まれることがあります。軽量モデルは、計算や書き換えの指示が特に苦手です。</li>
+          <li>おすすめは目安です。実際の速さは、PC の状態によって変わります。</li>
+        </ul>
+      </div>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>専用GPUがなくても使えますか？</h3>
+        <p>軽量モデルなら動かせますが、遅くなります。</p>
+        <h3>おすすめと違うモデルを使えますか？</h3>
+        <p>はい。切り替えは自由です。標準の3つ以外のモデルを名前で入れる機能は、Pro 版です（動作の保証は対象外です）。</p>
+      </div>
+      <h2>関連ガイド</h2>
+      <ul>
+        <li><a href="../ollama-gui-windows/">Ollama の GUI（Windows）の選び方</a></li>
+        <li><a href="../local-ai-pdf-chat/">ローカルAIでPDFに質問する方法</a></li>
+        <li><a href="../local-ai-confidential/">社外秘をChatGPTに入れたくないときの選択肢</a></li>
+        <li><a href="../">TemotoAIの機能を見る</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>PCに合うモデルを、アプリに選んでもらう</h2>
+      <p>Microsoft Store から入れられます。無料版は期限なしです。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_model_vram_v1">Microsoft Storeで入手（無料）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">TemotoAI</a>
+        <a href="../../../en/temotoai/local-llm-model-vram/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

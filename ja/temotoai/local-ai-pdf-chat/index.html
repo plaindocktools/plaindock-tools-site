@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ローカルAIでPDFに質問する方法（Windows）｜PCの外に出さずに | TemotoAI</title>
+  <meta name="description" content="PDF・Word・Excelの内容を、PCの中のAIに質問する方法。手作業、自作、アプリの違いと、TemotoAIの文書チャット（Pro版）の使い方と限界を正直に書きました。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/temotoai/local-ai-pdf-chat/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/temotoai/local-ai-pdf-chat/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/temotoai/local-ai-pdf-chat/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/temotoai/local-ai-pdf-chat/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ローカルAIでPDFに質問する方法（Windows）｜PCの外に出さずに | TemotoAI">
+  <meta property="og:description" content="PDF・Word・Excelの内容を、PCの中のAIに質問する方法。手作業、自作、アプリの違いと、TemotoAIの文書チャット（Pro版）の使い方と限界を正直に書きました。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/temotoai/local-ai-pdf-chat/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../../activememo/">ActiveMemo</option>
+            <option value="../" selected>TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/temotoai/local-ai-pdf-chat/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">TemotoAI ガイド</p>
+        <h1>ローカルAIでPDFに質問する方法（Windows）</h1>
+        <p class="lead">手元のPDFの内容を、AIに聞きたい。でも、社内の資料や契約書を、外部のサービスにアップロードするのは気が進まない。そんなときの、PCの中だけで完結する方法を整理しました。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_pdf_chat_v1">Microsoft Storeで入手（無料）</a>
+          <a class="button button-secondary" href="#methods">方法を比べる</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年11月29日</p>
+      <h2 id="methods">PDFをPCの中のAIに聞く、3つのやり方</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">やり方</th><th scope="col">向く人</th><th scope="col">注意点</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">PDFの文章をコピーして、チャットに貼る</th><td>1〜2枚の短い資料を、たまに聞く人</td><td>長い資料は入りきらない。毎回貼る手間がかかる</td></tr>
+          <tr><th scope="row">自分で仕組みを作る（LangChain と Ollama など）</th><td>プログラムが書ける人</td><td>作り込みと、引用の出し方は自分で用意する</td></tr>
+          <tr><th scope="row">文書に質問できるアプリを使う</th><td>手軽に、複数の文書をまとめて聞きたい人</td><td>アプリごとに、対応する形式や限界が違う</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>TemotoAI の「文書チャット」（Pro 版）</h2>
+      <p>TemotoAI は、PDF・Word（.docx）・Excel（.xlsx）・テキストの文書をいくつでも登録して、まとめて質問できます。</p>
+      <ol>
+        <li>文書を登録します。文書の内容は、PC の中で読み取って、検索のための索引にします。</li>
+        <li>質問すると、関係する部分だけを AI に渡します。</li>
+        <li>答えには、出典（文書名・ページ・見出し・シート名と行）が付きます。原文で確かめられます。</li>
+      </ol>
+      <p>文書の内容と索引は、PC の中だけに保存され、文書を削除すると索引も消えます。初めて使うときに、文書を読むための小さなモデル（約620MB）をインターネットから 1 回だけ取得します（文書の内容は送りません）。</p>
+      <h2>文書チャットにできないこと（先にお伝えします）</h2>
+      <div class="note-box app-limits">
+        <p><strong>ご利用前に</strong></p>
+        <ul>
+          <li>登録できるのは、最大100件、1ファイル30MBまで。PDFは300ページまで、表は5万行・50万セルまでです。</li>
+          <li>画像だけのPDF（スキャンした書類など）は、文字を読み取れないため登録できません。</li>
+          <li>数字や時刻の表記（「12時」と「12:00」など）の違いに弱いことがあります。</li>
+          <li>書かれていないことは「書かれていません」と答えるよう AI に指示していますが、AI の回答には誤りが含まれることがあります。大事な内容は、示された出典で原文を確かめてください。</li>
+          <li>縦書きの文書や、非常に長いPDFでの精度は、十分に確認できていません。</li>
+          <li>Windows 向けです。Ollama が別に必要です。</li>
+        </ul>
+      </div>
+      <h2>無料で使える範囲</h2>
+      <p>テキスト系のファイル（.txt .md .csv .json など）を、会話に添付して質問することは、無料版でできます。PDF・Word・Excel を登録する文書チャットは、Pro 版の機能です。</p>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>文書はどこかに送られますか？</h3>
+        <p>文書の内容を、開発者のサーバーに送ることはありません。文書の内容と質問は、設定した接続先の Ollama（初期値はお使いのPC自身。PC自身か LAN 内に限られます）にだけ渡されます。</p>
+        <h3>Wordの古い形式（.doc）は読めますか？</h3>
+        <p>対応しているのは .docx と .xlsx です。古い形式（.doc・.xls）は対象外です。</p>
+        <h3>どのモデルを使えばよいですか？</h3>
+        <p>PC に合うモデルは、アプリがおすすめします。目安は<a href="../local-llm-model-vram/">モデルの選び方のページ</a>にあります。</p>
+      </div>
+      <h2>関連ガイド</h2>
+      <ul>
+        <li><a href="../local-llm-model-vram/">ローカルLLMのモデルの選び方（GPUメモリ別の目安）</a></li>
+        <li><a href="../ollama-gui-windows/">Ollama の GUI（Windows）の選び方</a></li>
+        <li><a href="../local-ai-confidential/">社外秘をChatGPTに入れたくないときの選択肢</a></li>
+        <li><a href="../">TemotoAIの機能を見る</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>まずは無料版を入れて、あとから文書チャットを試す</h2>
+      <p>Microsoft Store から入れられます。無料版は期限なしです。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_pdf_chat_v1">Microsoft Storeで入手（無料）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">TemotoAI</a>
+        <a href="../../../en/temotoai/local-ai-pdf-chat/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
