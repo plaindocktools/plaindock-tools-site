@@ -70,7 +70,7 @@
 
     <article class="policy-card">
       <section class="meta">
-        <div><strong>Last updated</strong>2026/11/28</div>
+        <div><strong>Last updated</strong>2026/11/30</div>
         <div><strong>Developer</strong>PlainDock Tools</div>
         <div><strong>App</strong>TemotoAI</div>
       </section>
@@ -81,13 +81,14 @@
       <h2>3. Who the App communicates with</h2>
       <p>Your conversations are sent only to the Ollama server specified as the "connection target" in Settings. By default, this is your own PC (http://localhost:11434).</p>
       <ul>
-        <li>Your conversation is sent to this target and used to receive the AI's reply.</li>
+        <li>Your conversation is sent to this target and used to receive the AI's reply. When you send a message using a purpose template, a short instruction that shapes the form of the reply (not shown on screen) is also sent to this target together with your conversation.</li>
         <li>When you use document chat (Pro), the text of the documents you register (split into small pieces for searching) and the text of your questions are also sent to the Ollama server at this target (used for "embedding", which reads and searches the documents). Excerpts of the parts relevant to your question are also sent to this target to produce the reply.</li>
         <li>The target is limited to your own PC (localhost) or an IP address on your local network. If you change it to another computer, your conversations are sent to that computer, and its administrator's handling applies. Specify only targets you trust.</li>
         <li>Model downloads ("Model setup" in Settings) are performed by the connected Ollama, from Ollama's distribution site, Hugging Face and similar sources. The App does not download models directly.</li>
       </ul>
       <p>Apart from the target above, the following communication happens only when you take the action. None of it includes your conversations.</p>
       <ul>
+        <li>Starting Ollama: the App does not start Ollama automatically. It starts the Ollama installed on your PC only when you use the startup prompt button, "Setup", or "Save and check connection" in Settings (no communication is involved).</li>
         <li>Installing Ollama through "Setup" when it is not found on your PC (the direct-download edition only, not the Microsoft Store edition): only if you consent on the confirmation screen, the App downloads Ollama's installer from Ollama's official site (ollama.com) and runs it, after verifying the publisher's signature. Without your consent, it downloads and runs nothing. The Microsoft Store edition neither downloads nor runs the installer; it only opens the official page in your browser and guides you.</li>
         <li>Buttons such as "Help" and "Open": these open PlainDock Tools' site (plaindocktools.com) or similar pages in your default browser.</li>
       </ul>
