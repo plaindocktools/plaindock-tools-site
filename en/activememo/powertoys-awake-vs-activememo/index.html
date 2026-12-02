@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PowerToys Awake: How to Use It and What It Cannot Do | How It Differs from ActiveMemo (Windows) | ActiveMemo</title>
+  <meta name="description" content="PowerToys Awake's four modes, the keep-screen-on setting, lock-screen behavior, and when it fits, from Microsoft's documentation. How it differs from ActiveMemo, and when to use which.">
+  <link rel="canonical" href="https://plaindocktools.com/en/activememo/powertoys-awake-vs-activememo/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/activememo/powertoys-awake-vs-activememo/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/activememo/powertoys-awake-vs-activememo/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/activememo/powertoys-awake-vs-activememo/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PowerToys Awake: How to Use It and What It Cannot Do | How It Differs from ActiveMemo (Windows) | ActiveMemo">
+  <meta property="og:description" content="PowerToys Awake's four modes, the keep-screen-on setting, lock-screen behavior, and when it fits, from Microsoft's documentation. How it differs from ActiveMemo, and when to use which.">
+  <meta property="og:url" content="https://plaindocktools.com/en/activememo/powertoys-awake-vs-activememo/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools home">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="Site navigation">
+          <a href="../../">Home</a>
+          <a href="../../privacy/">Privacy</a>
+          <a href="../../support/">Support</a>
+          <select class="app-select" aria-label="Apps" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">Apps</option>
+            <option value="../" selected>ActiveMemo</option>
+            <option value="../../temotoai/">TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="Language switcher">
+          <span aria-current="true">English</span>
+          <a href="../../../ja/activememo/powertoys-awake-vs-activememo/" aria-label="View this page in Japanese">日本語</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">ActiveMemo guide</p>
+        <h1>PowerToys Awake: how to use it, what it cannot do, and how it differs from ActiveMemo</h1>
+        <p class="lead">If you searched for how to use PowerToys Awake: it is a Microsoft utility that keeps your PC awake without changing power and sleep settings. Here are its modes, its limits, and how it differs from ActiveMemo. If you only need to keep the PC awake, Awake is enough.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=en-us&amp;gl=US&amp;cid=am_site_en_awake_v1">Try free for 7 days (Microsoft Store)</a>
+          <a class="button button-secondary" href="#vs">See how they differ</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">Last updated: December 2, 2026</p>
+      <h2>What PowerToys Awake is</h2>
+      <p><a href="https://learn.microsoft.com/en-us/windows/powertoys/awake">Microsoft Learn</a> describes it as a Windows utility that keeps a computer awake without managing its power and sleep settings. It is useful for keeping the PC from sleeping during long-running tasks, presentations, or downloads.</p>
+      <h2>How to use it (from Microsoft's documentation)</h2>
+      <ol>
+        <li>Open PowerToys settings and turn on "Enable Awake." You can also run it from the executable in the PowerToys install folder (PowerToys.Awake.exe).</li>
+        <li>Choose a mode (see the table below).</li>
+        <li>If you also want the screen to stay on, turn on "Keep screen on."</li>
+      </ol>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">Mode</th><th scope="col">What it does</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Keep using the selected power plan</th><td>The PC's power state is not affected. Awake runs in the background without requesting special power behavior</td></tr>
+            <tr><th scope="row">Keep awake indefinitely</th><td>The PC stays on until you explicitly put it to sleep or close or disable the app</td></tr>
+            <tr><th scope="row">Keep awake for a time interval</th><td>The PC does not sleep for the time you set. After that, Awake returns to its disabled state</td></tr>
+            <tr><th scope="row">Keep awake until expiration</th><td>The PC stays on until the date and time you set</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Keeping the screen on</h2>
+      <p>By default, even when the PC stays awake, the connected display turns off. To keep the display on as well, use "Keep screen on." This works only while Awake is enabled with one of the custom power states selected, and only while the computer is unlocked.</p>
+      <h2>Limits and cautions (from Microsoft's documentation)</h2>
+      <ul>
+        <li>It is active only while you are signed in and it is enabled.</li>
+        <li>At the lock screen it does not keep the display on, even with "Keep screen on" enabled. Windows may turn off the display according to the power plan.</li>
+        <li>It does not prevent actions you start yourself, such as manually putting the PC to sleep or hibernating.</li>
+        <li>The documentation says that if you need to stay awake permanently (especially when leaving a shared environment), you should configure the Windows power plan directly and lock the computer for security.</li>
+      </ul>
+      <p>We have not found guidance for keeping a Teams "Away" status with Awake, and we have not tried it.</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/en/k-awake.jpg" alt="A chart comparing the purpose and features of PowerToys Awake and ActiveMemo" width="1280" height="800" loading="lazy">
+        <figcaption>They have different goals. If you only need to keep the PC awake, Awake is enough.</figcaption>
+      </figure>
+      <h2 id="vs">How it differs from ActiveMemo</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col"></th><th scope="col">PowerToys Awake</th><th scope="col">ActiveMemo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Main purpose</th><td>Keep the PC awake without changing power settings</td><td>Keep the PC active while you are at your desk, with local notes</td></tr>
+            <tr><th scope="row">How you get it</th><td>Included in PowerToys (a Microsoft utility)</td><td>Install from Microsoft Store</td></tr>
+            <tr><th scope="row">Duration and setup</th><td>Choose a mode: indefinite, for a time, until a date</td><td>Starts turned on. Use the switch at the bottom left to turn it on or off</td></tr>
+            <tr><th scope="row">Notes</th><td>No</td><td>Yes (stored locally on your PC)</td></tr>
+            <tr><th scope="row">Trial</th><td>A free utility</td><td>All features free for 7 days</td></tr>
+            <tr><th scope="row">Teams status</th><td>We have not found guidance for keeping a status</td><td>Green status stayed on in the developer's environment (may vary)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>If you only wait for long jobs or downloads, Awake is enough. If you want your PC to stay active the whole time you are at your desk and to jot down ideas on the spot, you can try ActiveMemo.</p>
+      <p>ActiveMemo (read "active memo" in Japanese: アクティブメモ) is a Windows app that combines Keep Active, which keeps your PC active while you are at your desk, with quick local notes. The name comes from "Active" and "Memo". It does not work by moving the mouse cursor. It starts turned on and keeps working when minimized.</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/activememo/v3/en/01-teams-active.jpg" alt="ActiveMemo screen with Keep Active on while writing a work note" width="1200" height="675" loading="lazy">
+        <figcaption>The ActiveMemo screen. Keep your PC active while you are at your desk and write notes.</figcaption>
+      </figure>
+      <h2>What ActiveMemo cannot do</h2>
+      <div class="note-box app-limits">
+        <p><strong>Before you start</strong></p>
+        <ul>
+          <li>Keep Active does not work while your PC is asleep or the screen is locked.</li>
+          <li>Closing the app with the × button also stops Keep Active.</li>
+          <li>How long a status such as Teams stays green can vary with your setup and your organization's settings.</li>
+          <li>Please follow your employer's or organization's rules. We do not recommend using it to misrepresent your working status.</li>
+        </ul>
+      </div>
+      <h2>FAQ</h2>
+      <div class="guide-faq">
+        <h3>Can I use Awake and ActiveMemo at the same time?</h3>
+        <p>We do not expect them to be used together. Choosing the one that fits your goal is simpler.</p>
+        <h3>Does Awake stop Teams from showing Away?</h3>
+        <p>We have not confirmed it. Microsoft's documentation says a locked PC shows Away. We have not found guidance for keeping a Teams status in Awake's documentation.</p>
+        <h3>Can I use it on a work PC?</h3>
+        <p>That depends on your employer or organization. Please check beforehand that installing and using it is allowed.</p>
+        <h3>Is ActiveMemo free?</h3>
+        <p>Every feature is free for 7 days from the first launch. To keep using it after that, you need ActiveMemo Pro (a subscription). Without Pro you can still view, copy, and export your existing notes.</p>
+      </div>
+      <h2>Related guides</h2>
+      <ul>
+        <li><a href="../keep-pc-active/">Keeping your PC awake and out of "Away": the overview</a></li>
+        <li><a href="../teams-away-time/">How long until Teams shows Away? Can you change it?</a></li>
+        <li><a href="../teams-away-status/">How to stop Teams showing Away at your desk</a></li>
+        <li><a href="../teams-stay-available/">Software to keep Teams from showing Away</a></li>
+        <li><a href="../mouse-jiggler-alternative/">A mouse jiggler alternative for Windows</a></li>
+        <li><a href="../prevent-sleep-windows/">How to prevent Windows from sleeping</a></li>
+        <li><a href="../windows-sleep-settings/">Windows settings to stop sleep: step by step</a></li>
+        <li><a href="../">Explore ActiveMemo features</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>Try it for 7 days in your everyday work</h2>
+      <p>Install ActiveMemo from Microsoft Store to start your 7-day free trial.</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=en-us&amp;gl=US&amp;cid=am_site_en_awake_v1">Try free for 7 days (Microsoft Store)</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../../">Home</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../support/">Support</a>
+        <a href="../">ActiveMemo</a>
+        <a href="../../../ja/activememo/powertoys-awake-vs-activememo/">日本語</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

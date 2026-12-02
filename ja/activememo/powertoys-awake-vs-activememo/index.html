@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PowerToys Awakeの使い方とできないこと｜ActiveMemoとの違い（Windowsのスリープ防止） | ActiveMemo</title>
+  <meta name="description" content="PowerToys Awakeの4つのモード、画面を保持する設定、ロック画面での動き、向いている場面をMicrosoftの資料から整理。ActiveMemoとの違いと使い分けの目安も。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/activememo/powertoys-awake-vs-activememo/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/activememo/powertoys-awake-vs-activememo/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/activememo/powertoys-awake-vs-activememo/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/activememo/powertoys-awake-vs-activememo/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PowerToys Awakeの使い方とできないこと｜ActiveMemoとの違い（Windowsのスリープ防止） | ActiveMemo">
+  <meta property="og:description" content="PowerToys Awakeの4つのモード、画面を保持する設定、ロック画面での動き、向いている場面をMicrosoftの資料から整理。ActiveMemoとの違いと使い分けの目安も。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/activememo/powertoys-awake-vs-activememo/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../" selected>ActiveMemo</option>
+            <option value="../../temotoai/">TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/activememo/powertoys-awake-vs-activememo/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">ActiveMemo ガイド</p>
+        <h1>PowerToys Awakeの使い方とできないこと。ActiveMemoとの違い</h1>
+        <p class="lead">「PowerToys Awake 使い方」で探している方へ。Awakeは、電源とスリープの設定を変えずにPCを起動し続けるMicrosoftのユーティリティです。モード、できないこと、ActiveMemoとの使い分けを整理しました。眠らせないだけなら、Awakeで十分です。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=ja-jp&amp;gl=JP&amp;cid=am_site_ja_awake_v1">7日間無料で試す（Microsoft Store）</a>
+          <a class="button button-secondary" href="#vs">使い分けを見る</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年12月2日</p>
+      <h2>PowerToys Awakeとは</h2>
+      <p><a href="https://learn.microsoft.com/ja-jp/windows/powertoys/awake">Microsoft Learn</a>では、「電源とスリープの設定を変更せずにコンピューターを起動し続けるWindowsユーティリティ」と説明されています。実行時間の長いタスク、プレゼンテーション、ダウンロード中に、PCがスリープ状態にならないようにするのに役立つとされています。</p>
+      <h2>使い方（Microsoftの資料より）</h2>
+      <ol>
+        <li>PowerToysの設定を開き、Awakeの「Awakeを有効にする」をオンにします。PowerToysのインストールフォルダーにある実行ファイル（PowerToys.Awake.exe）から使うこともできます。</li>
+        <li>モードを選びます（下の表）。</li>
+        <li>画面も消したくないときは、「画面を保持」をオンにします。</li>
+      </ol>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">モード</th><th scope="col">動き</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">選択した電源プランを引き続き使用する</th><td>PCの電源状態は影響を受けない。Awakeはバックグラウンドで動くが、特別な電源動作は要求しない</td></tr>
+            <tr><th scope="row">無期限にスリープしないようにする</th><td>PCを明示的にスリープさせるか、アプリを閉じる・無効にするまで、起動したまま</td></tr>
+            <tr><th scope="row">一定の時間、スリープ状態にならないようにする</th><td>指定した時間、スリープしない。時間が過ぎると、無効の状態に戻る</td></tr>
+            <tr><th scope="row">有効期限が切れるまで目を覚ましておく</th><td>決めた日付と時刻まで、起動したまま</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>画面をオンにしたままにする設定</h2>
+      <p>既定では、PCが起動したままでも、画面（ディスプレイ）はオフになります。画面も使えるようにしたいときは、「画面を保持」を使います。この設定は、Awakeが有効で、いずれかのカスタム電源状態が選ばれているときだけ働き、PCのロックが解除されている間だけ適用されます。</p>
+      <h2>できないこと・注意（Microsoftの資料より）</h2>
+      <ul>
+        <li>サインインしていて、有効になっているときだけ働きます。</li>
+        <li>ロック画面では、「画面を保持」がオンでも画面を保持しません。Windowsが電源プランに従って、画面をオフにすることがあります。</li>
+        <li>ユーザーが手動でPCをスリープや休止状態にする操作は、防ぎません。</li>
+        <li>資料には、永続的に起動し続ける必要がある場合（特に共有環境で席を離れるとき）は、電源プランを直接設定し、セキュリティのためにPCをロックするように、と書かれています。</li>
+      </ul>
+      <p>また、Teamsの「退席中」表示を保つ目的の案内は、見つけられていません。当方でも、Awakeで試していません。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/ja/k-awake.jpg" alt="PowerToys AwakeとActiveMemoの目的と特徴を並べた図" width="1280" height="760" loading="lazy">
+        <figcaption>目的が違います。眠らせないだけなら、Awakeで十分です。</figcaption>
+      </figure>
+      <h2 id="vs">ActiveMemoとの使い分け</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">観点</th><th scope="col">PowerToys Awake</th><th scope="col">ActiveMemo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">主な目的</th><td>電源設定を変えず、PCを起動し続ける</td><td>席にいる間、PCをアクティブに保つ。ローカルメモつき</td></tr>
+            <tr><th scope="row">入手方法</th><td>PowerToysに含まれる（Microsoftのユーティリティ）</td><td>Microsoft Storeからインストール</td></tr>
+            <tr><th scope="row">期間・設定</th><td>無期限・一定時間・有効期限など、モードで選ぶ</td><td>起動すると最初からオン。画面左下のスイッチでオン／オフ</td></tr>
+            <tr><th scope="row">メモ機能</th><td>なし</td><td>あり（メモはPC内にローカル保存）</td></tr>
+            <tr><th scope="row">試用</th><td>無料のユーティリティ</td><td>7日間、すべての機能が無料</td></tr>
+            <tr><th scope="row">Teamsの表示</th><td>保つ目的の案内は見つけていない</td><td>開発者の環境で、緑表示が続くことを確認（環境で変わる）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>長い処理やダウンロードを待つだけなら、Awakeで足ります。席にいる間ずっとPCをアクティブに保ち、思いついたことをその場でメモしたいなら、ActiveMemoを試せます。</p>
+      <p>ActiveMemo（アクティブメモ）は、席にいる間のPCをアクティブに保つ「Keep Active」と、すぐ使えるローカルメモをひとつにしたWindowsアプリです。名前は、Active（アクティブ）とMemo（メモ）から。マウスカーソルを動かす方式ではありません。起動すると最初からオンで、最小化しても続きます。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/activememo/v3/ja/01-teams-active.jpg" alt="Teamsをアクティブに保ちながら作業メモを書いているActiveMemoの画面" width="1200" height="675" loading="lazy">
+        <figcaption>ActiveMemoの画面。席にいる間にPCをアクティブに保ちながら、作業メモを書けます。</figcaption>
+      </figure>
+      <h2>ActiveMemoにできないこと（先にお伝えします）</h2>
+      <div class="note-box app-limits">
+        <p><strong>ご利用前に</strong></p>
+        <ul>
+          <li>PCがスリープしているときや、画面がロックされているときは、Keep Activeは働きません。</li>
+          <li>ウィンドウの×ボタンでアプリを終了すると、Keep Activeも止まります。</li>
+          <li>Teamsなどの表示の続き方は、お使いの環境や組織の設定によって変わる場合があります。</li>
+          <li>勤務先・所属組織のルールに従ってお使いください。勤務状況を偽る目的での利用はおすすめしません。</li>
+        </ul>
+      </div>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>AwakeとActiveMemoは、同時に使えますか？</h3>
+        <p>同時に使うことは想定していません。目的に合うほうを1つ選ぶほうが、分かりやすいです。</p>
+        <h3>Awakeを使えば、Teamsは退席中になりませんか？</h3>
+        <p>当方では確認していません。Microsoftの資料では、PCがロックされると退席中になるとされています。Teamsの表示を保つ目的の案内は、Awakeの資料には見つけていません。</p>
+        <h3>会社のPCでも使えますか？</h3>
+        <p>勤務先・所属組織のルールによります。インストールや利用が許可されているか、事前に確認してください。</p>
+        <h3>ActiveMemoは無料ですか？</h3>
+        <p>初回起動から7日間は、すべての機能を無料で試せます。そのあとも続けて使うには、ActiveMemo Pro（サブスクリプション）が必要です。Proにしない場合も、今あるメモの閲覧・コピー・エクスポートは使えます。</p>
+      </div>
+      <h2>関連ガイド</h2>
+      <ul>
+        <li><a href="../keep-pc-active/">PCをスリープ・退席中にしない方法まとめ（入口）</a></li>
+        <li><a href="../teams-away-time/">Teamsが退席中になるまで何分？時間は変えられる？</a></li>
+        <li><a href="../teams-away-status/">Teamsで退席中にしない方法</a></li>
+        <li><a href="../teams-stay-available/">Teamsが退席中にならないソフト</a></li>
+        <li><a href="../mouse-jiggler-alternative/">マウスジグラーの代わりになるソフト</a></li>
+        <li><a href="../prevent-sleep-windows/">Windowsのスリープ防止ソフトと設定</a></li>
+        <li><a href="../windows-sleep-settings/">Windowsでスリープしない設定の手順</a></li>
+        <li><a href="../">ActiveMemoの機能を見る</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>まずは7日間、いつもの作業で試す</h2>
+      <p>Microsoft StoreからActiveMemoをインストールすると、7日間の無料試用が始まります。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=ja-jp&amp;gl=JP&amp;cid=am_site_ja_awake_v1">7日間無料で試す（Microsoft Store）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">ActiveMemo</a>
+        <a href="../../../en/activememo/powertoys-awake-vs-activememo/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

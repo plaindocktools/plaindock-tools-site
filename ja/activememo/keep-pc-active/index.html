@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PCをスリープ・退席中にしない方法まとめ（Windows）｜マウスジグラー・Awake・設定・アプリの選び方 | ActiveMemo</title>
+  <meta name="description" content="「マウスジグラー」「Teams 退席中 ならない」「PC スリープ 防止」「離席 ステータス 維持」で探している方へ。止めたいもの別に、設定・PowerToys Awake・機器・アプリの選び方を、できないことまで整理しました。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/activememo/keep-pc-active/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/activememo/keep-pc-active/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/activememo/keep-pc-active/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/activememo/keep-pc-active/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PCをスリープ・退席中にしない方法まとめ（Windows）｜マウスジグラー・Awake・設定・アプリの選び方 | ActiveMemo">
+  <meta property="og:description" content="「マウスジグラー」「Teams 退席中 ならない」「PC スリープ 防止」「離席 ステータス 維持」で探している方へ。止めたいもの別に、設定・PowerToys Awake・機器・アプリの選び方を、できないことまで整理しました。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/activememo/keep-pc-active/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../" selected>ActiveMemo</option>
+            <option value="../../temotoai/">TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/activememo/keep-pc-active/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">ActiveMemo ガイド（入口）</p>
+        <h1>PCをスリープ・退席中にしない方法まとめ（Windows）。目的別の選び方</h1>
+        <p class="lead">「マウスジグラー」「Teams 退席中 ならない」「PC スリープ 防止」「離席 ステータス 維持」で探している方へ。止めたいものによって、いちばん軽い方法が変わります。目的別に、設定からアプリまでを順番に整理しました。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=ja-jp&amp;gl=JP&amp;cid=am_site_ja_hub_v1">7日間無料で試す（Microsoft Store）</a>
+          <a class="button button-secondary" href="#compare">方法を比べる</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年12月2日</p>
+      <h2>まず結論：止めたいものを決める</h2>
+      <p>PCのスリープや画面オフを止めたいのか、Teamsなどの「退席中」表示を減らしたいのか。ここが違うと、選ぶ方法が変わります。どちらも、まずは設定や公式の機能から試すのが安全です。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/ja/k-choose.jpg" alt="目的別に、スリープを止める方法と退席中表示を減らす方法を並べた図" width="1280" height="720" loading="lazy">
+        <figcaption>止めたいものを決めてから、軽い方法の順に試します。</figcaption>
+      </figure>
+      <h2 id="compare">方法の比べ方</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">方法</th><th scope="col">向いていること</th><th scope="col">注意</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Windowsの設定</th><td>スリープ・画面オフの時間を変える。いちばん簡単</td><td>会社のPCでは、組織の設定で変えられないことがある。Teamsの「退席中」は、スリープとは別の条件（数分の非アクティブ・ロック）でも切り替わる（Microsoftの資料）</td></tr>
+            <tr><th scope="row">PowerToys Awake</th><td>電源設定を変えず、PCを起動し続ける（長い処理・プレゼン・ダウンロード）</td><td>サインイン中だけ有効。ロック画面では画面を保持しない。Teamsの表示を保つ目的の案内は見つけていない</td></tr>
+            <tr><th scope="row">USB機器タイプ（マウスジグラー）</th><td>カーソルを動かして、PCが放置状態に見えないようにする</td><td>購入が必要。USBポートを使う。会社のPCでは接続が制限されることがある</td></tr>
+            <tr><th scope="row">カーソルを動かすソフト</th><td>同じ目的を、ソフトで行う</td><td>作業中にカーソルが動く。会社のPCでは、インストールが制限されることがある</td></tr>
+            <tr><th scope="row">ActiveMemo</th><td>席にいる間、PCをアクティブに保つ。ローカルメモつき</td><td>スリープ中・ロック中は働かない。7日間無料のあとはPro（サブスクリプション）が必要</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>この表は一般的な傾向です。製品や環境によって異なります。</p>
+      <h2>目的別の詳しいガイド</h2>
+      <ul>
+        <li><a href="../teams-away-time/">Teamsが退席中になるまで何分？時間は変えられる？</a>：Microsoftの資料にある条件と、変えられるもの・変えられないもの</li>
+        <li><a href="../teams-away-status/">Teamsで退席中にしない方法</a>：ステータスメッセージ・予定表・設定・アプリを、試しやすい順に</li>
+        <li><a href="../teams-stay-available/">Teamsが退席中にならないソフト</a>：ソフトの選び方と、できないこと</li>
+        <li><a href="../mouse-jiggler-alternative/">マウスジグラーの代わりになるソフト</a>：機器・カーソルを動かすソフト・ActiveMemoの比較</li>
+        <li><a href="../windows-sleep-settings/">Windowsでスリープしない設定の手順</a>：Windows 11／10、ノートPCのフタ、会社PCの注意</li>
+        <li><a href="../powertoys-awake-vs-activememo/">PowerToys Awakeの使い方とActiveMemoとの違い</a>：モード、できないこと、使い分け</li>
+        <li><a href="../prevent-sleep-windows/">Windowsのスリープ防止ソフトと設定</a>：設定→Awake→アプリの順番</li>
+      </ul>
+      <h2>ActiveMemo（アクティブメモ）とは</h2>
+      <p>ActiveMemo（アクティブメモ）は、席にいる間のPCをアクティブに保つ「Keep Active」と、すぐ使えるローカルメモをひとつにしたWindowsアプリです。名前は、Active（アクティブ）とMemo（メモ）から。マウスカーソルを動かす方式ではありません。起動すると最初からオンで、最小化しても続きます。</p>
+      <p>開発者の利用環境では、数時間マウスやキーボードを操作しない状態でも、Teamsの緑表示が続くことを確認しています。お使いの環境や組織の設定によって、結果は変わる場合があります。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/activememo/v3/ja/01-teams-active.jpg" alt="Teamsをアクティブに保ちながら作業メモを書いているActiveMemoの画面" width="1200" height="675" loading="lazy">
+        <figcaption>ActiveMemoの画面。席にいる間にPCをアクティブに保ちながら、作業メモを書けます。</figcaption>
+      </figure>
+      <h2>ActiveMemoにできないこと（先にお伝えします）</h2>
+      <div class="note-box app-limits">
+        <p><strong>ご利用前に</strong></p>
+        <ul>
+          <li>PCがスリープしているときや、画面がロックされているときは、Keep Activeは働きません。</li>
+          <li>ウィンドウの×ボタンでアプリを終了すると、Keep Activeも止まります。</li>
+          <li>Teamsなどの表示の続き方は、お使いの環境や組織の設定によって変わる場合があります。</li>
+          <li>勤務先・所属組織のルールに従ってお使いください。勤務状況を偽る目的での利用はおすすめしません。</li>
+        </ul>
+      </div>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>マウスジグラーと何が違いますか？</h3>
+        <p>目的は近いですが、カーソルを動かす方式ではありません。席にいる間にPCをアクティブに保つアプリです。比較は<a href="../mouse-jiggler-alternative/">こちら</a>。</p>
+        <h3>Teamsの「退席中」を完全に防げますか？</h3>
+        <p>できると約束することはできません。ステータスメッセージや予定表で、状況を伝えるのが確実です。ActiveMemoは、席にいる間のPCをアクティブに保つためのアプリで、Teamsの表示を保証するものではありません。</p>
+        <h3>席を離れても大丈夫ですか？</h3>
+        <p>PCがスリープしているときや、画面がロックされているときは働きません。席を離れるときは、PCをロックしてください。勤務先のルールにも従ってください。</p>
+        <h3>無料で使えますか？</h3>
+        <p>初回起動から7日間は、すべての機能を無料で試せます。そのあとも続けて使うには、ActiveMemo Pro（サブスクリプション）が必要です。Proにしない場合も、今あるメモの閲覧・コピー・エクスポートは使えます。</p>
+      </div>
+      
+    </article>
+
+    <section class="guide-cta">
+      <h2>まずは7日間、いつもの作業で試す</h2>
+      <p>Microsoft StoreからActiveMemoをインストールすると、7日間の無料試用が始まります。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=ja-jp&amp;gl=JP&amp;cid=am_site_ja_hub_v1">7日間無料で試す（Microsoft Store）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">ActiveMemo</a>
+        <a href="../../../en/activememo/keep-pc-active/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

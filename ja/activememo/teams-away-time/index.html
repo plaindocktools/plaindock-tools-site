@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teamsが退席中になるまで何分？時間は変えられる？｜仕組みと現実的な対処（Windows） | ActiveMemo</title>
+  <meta name="description" content="Teamsが「退席中」になるまでの時間と、変えられるのか。Microsoftの資料をもとに、条件・できること・できないことを整理。ステータスメッセージ・予定表・設定・アプリの順に対処を紹介します。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/activememo/teams-away-time/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/activememo/teams-away-time/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/activememo/teams-away-time/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/activememo/teams-away-time/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Teamsが退席中になるまで何分？時間は変えられる？｜仕組みと現実的な対処（Windows） | ActiveMemo">
+  <meta property="og:description" content="Teamsが「退席中」になるまでの時間と、変えられるのか。Microsoftの資料をもとに、条件・できること・できないことを整理。ステータスメッセージ・予定表・設定・アプリの順に対処を紹介します。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/activememo/teams-away-time/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../" selected>ActiveMemo</option>
+            <option value="../../temotoai/">TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/activememo/teams-away-time/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">ActiveMemo ガイド</p>
+        <h1>Teamsが「退席中」になるまで何分？時間は変えられる？</h1>
+        <p class="lead">「Teams 退席中 時間」「5分 変更」で探している方へ。Microsoftの資料に書かれている条件と、変えられるもの・変えられないもの、現実的な対処を整理しました。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=ja-jp&amp;gl=JP&amp;cid=am_site_ja_awaytime_v1">7日間無料で試す（Microsoft Store）</a>
+          <a class="button button-secondary" href="#coping">対処を見る</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年12月2日</p>
+      <h2>結論（先に）</h2>
+      <ul>
+        <li>Microsoftの資料には、「たとえば、デスクトップが5分以上非アクティブな場合、プレゼンス状態は退席中に変わります」と書かれています。</li>
+        <li>この時間を変える設定は、確認できていません。Microsoftのコミュニティの回答でも、基本的にはできないと案内されています（2020年の回答。Teamsの更新で変わっている場合があります）。</li>
+        <li>PCをロックしたり、スリープにしたりしても切り替わります。時間を気にするより、状況を伝える方法を使うほうが現実的です。</li>
+      </ul>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/ja/k-time.jpg" alt="Teamsが退席中・オフラインになる条件の流れの図" width="1280" height="640" loading="lazy">
+        <figcaption>Microsoftの資料にある条件です。「5分」は資料の例で、環境や更新で変わる場合があります。</figcaption>
+      </figure>
+      <h2>退席中になる条件（Microsoftの資料より）</h2>
+      <p>トラブルシューティングの資料（<a href="https://learn.microsoft.com/ja-jp/troubleshoot/microsoftteams/teams-im-presence/presence-not-show-actual-status">Microsoft Learn</a>）では、デスクトップが5分以上非アクティブな場合に退席中に変わる、という例が示されています。デスクトップが非アクティブになる例として、「コンピューターをロックする」「コンピューターがアイドルモードまたはスリープモードに切り替わる」「デスクトップのTeamsではなくTeamsモバイルアプリを積極的に使っている」が挙げられています。</p>
+      <p>管理者向けの資料（<a href="https://learn.microsoft.com/ja-jp/microsoftteams/presence-admins">User presence in Teams</a>）では、PCでは数分操作がない、またはPCがロックされると「退席中」になり、PCがスリープすると「オフライン」になるとされています。モバイルでは、Teamsアプリがバックグラウンドになると「退席中」になり、24時間操作がないと「オフライン」になります。</p>
+      <h2 id="coping">時間を変えるより、現実的な対処</h2>
+      <ol>
+        <li><strong>ステータスメッセージで伝える。</strong>プロフィールから「ステータス メッセージを設定」を選び、「資料を読んでいるため、退席中に見えることがあります。連絡は大丈夫です」のように書いておきます。</li>
+        <li><strong>予定表に予定を入れる。</strong>集中して作業する時間は、予定表に入れておきます。理由のある状態として、周りに伝わります。</li>
+        <li><strong>PCの画面オフ・スリープ・ロックの時間を見直す。</strong>組織のポリシーの範囲で、時間を少し長くします。ただし、ロックされると退席中になる点は変わりません。手順は<a href="../windows-sleep-settings/">こちら</a>。</li>
+        <li><strong>席にいる間はPCをアクティブに保つアプリを使う。</strong>ActiveMemoなどです。以下の説明を読んで、できないことも確認してください。</li>
+      </ol>
+      <h2>ActiveMemoでできること</h2>
+      <p>ActiveMemo（アクティブメモ）は、席にいる間のPCをアクティブに保つ「Keep Active」と、すぐ使えるローカルメモをひとつにしたWindowsアプリです。名前は、Active（アクティブ）とMemo（メモ）から。マウスカーソルを動かす方式ではありません。起動すると最初からオンで、最小化しても続きます。</p>
+      <p>開発者の利用環境では、数時間マウスやキーボードを操作しない状態でも、Teamsの緑表示が続くことを確認しています。お使いの環境や組織の設定によって、結果は変わる場合があります。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/activememo/v3/ja/01-teams-active.jpg" alt="Teamsをアクティブに保ちながら作業メモを書いているActiveMemoの画面" width="1200" height="675" loading="lazy">
+        <figcaption>ActiveMemoの画面。席にいる間にPCをアクティブに保ちながら、作業メモを書けます。</figcaption>
+      </figure>
+      <h2>ActiveMemoにできないこと（先にお伝えします）</h2>
+      <div class="note-box app-limits">
+        <p><strong>ご利用前に</strong></p>
+        <ul>
+          <li>PCがスリープしているときや、画面がロックされているときは、Keep Activeは働きません。</li>
+          <li>ウィンドウの×ボタンでアプリを終了すると、Keep Activeも止まります。</li>
+          <li>Teamsなどの表示の続き方は、お使いの環境や組織の設定によって変わる場合があります。</li>
+          <li>勤務先・所属組織のルールに従ってお使いください。勤務状況を偽る目的での利用はおすすめしません。</li>
+        </ul>
+      </div>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>退席中になるまでの時間は変えられますか？</h3>
+        <p>変える設定は確認できていません。Microsoftの資料にあるのは、5分以上非アクティブだと退席中に変わる、という例です。環境や更新で変わる場合があります。</p>
+        <h3>PCをロックしても、退席中にならないようにできますか？</h3>
+        <p>ロックされると、非アクティブとして扱われ、退席中になります（Microsoftの資料）。ActiveMemoも、ロック中は働きません。席を離れるときは、PCをロックしてください。</p>
+        <h3>ActiveMemoなら、完全に防げますか？</h3>
+        <p>できると約束することはできません。ステータスメッセージや予定表で、状況を伝えるのが確実です。</p>
+        <h3>無料で使えますか？</h3>
+        <p>初回起動から7日間は、すべての機能を無料で試せます。そのあとも続けて使うには、ActiveMemo Pro（サブスクリプション）が必要です。Proにしない場合も、今あるメモの閲覧・コピー・エクスポートは使えます。</p>
+      </div>
+      <h2>関連ガイド</h2>
+      <ul>
+        <li><a href="../keep-pc-active/">PCをスリープ・退席中にしない方法まとめ（入口）</a></li>
+        <li><a href="../teams-away-status/">Teamsで退席中にしない方法</a></li>
+        <li><a href="../teams-stay-available/">Teamsが退席中にならないソフト</a></li>
+        <li><a href="../mouse-jiggler-alternative/">マウスジグラーの代わりになるソフト</a></li>
+        <li><a href="../prevent-sleep-windows/">Windowsのスリープ防止ソフトと設定</a></li>
+        <li><a href="../windows-sleep-settings/">Windowsでスリープしない設定の手順</a></li>
+        <li><a href="../powertoys-awake-vs-activememo/">PowerToys Awakeの使い方とActiveMemoとの違い</a></li>
+        <li><a href="../">ActiveMemoの機能を見る</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>まずは7日間、いつもの会議で試す</h2>
+      <p>Microsoft StoreからActiveMemoをインストールすると、7日間の無料試用が始まります。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9mzx09bst9ph?hl=ja-jp&amp;gl=JP&amp;cid=am_site_ja_awaytime_v1">7日間無料で試す（Microsoft Store）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">ActiveMemo</a>
+        <a href="../../../en/activememo/teams-away-time/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
