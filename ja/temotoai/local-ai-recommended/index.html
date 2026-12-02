@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ローカルAIのおすすめ｜PCスペック別・用途別の選び方と早見表（Windows） | TemotoAI</title>
+  <meta name="description" content="ローカルAIのおすすめを、ランキングの代わりにPCスペック別・用途別で整理。選ぶ順番（PC→アプリ→モデル）、アプリとモデルの目安、注意点を、確認できていない点も含めて正直に書きました。">
+  <link rel="canonical" href="https://plaindocktools.com/ja/temotoai/local-ai-recommended/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/temotoai/local-ai-recommended/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/temotoai/local-ai-recommended/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/temotoai/local-ai-recommended/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ローカルAIのおすすめ｜PCスペック別・用途別の選び方と早見表（Windows） | TemotoAI">
+  <meta property="og:description" content="ローカルAIのおすすめを、ランキングの代わりにPCスペック別・用途別で整理。選ぶ順番（PC→アプリ→モデル）、アプリとモデルの目安、注意点を、確認できていない点も含めて正直に書きました。">
+  <meta property="og:url" content="https://plaindocktools.com/ja/temotoai/local-ai-recommended/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools ホーム">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="サイトナビゲーション">
+          <a href="../../">ホーム</a>
+          <a href="../../privacy/">プライバシー</a>
+          <a href="../../support/">サポート</a>
+          <select class="app-select" aria-label="アプリ一覧" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">アプリ一覧</option>
+            <option value="../../activememo/">ActiveMemo</option>
+            <option value="../" selected>TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="言語切り替え">
+          <span aria-current="true">日本語</span>
+          <a href="../../../en/temotoai/local-ai-recommended/" aria-label="View this page in English">English</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">TemotoAI ガイド</p>
+        <h1>ローカルAIのおすすめ：PCスペック別・用途別の選び方（Windows）</h1>
+        <p class="lead">「ローカルAI おすすめ」「ランキング」で探している方へ。順位表は載せません。モデルは次々に入れ替わり、同じモデルでも、PCに収まるかどうかで使い心地が変わるからです。代わりに、選ぶ順番と、条件別の早見表をまとめました。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_recommended_v1">Microsoft Storeで入手（無料）</a>
+          <a class="button button-secondary" href="#order">選ぶ順番を見る</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">最終更新: 2026年12月2日</p>
+      <h2 id="order">まず結論：選ぶ順番は3つ</h2>
+      <p>ローカルAIは、<strong>PCの性能 → アプリ → モデル</strong>の順に決めると迷いません。モデルの人気や順位から選ぶと、PCに収まらず、遅い・動かないことがあります。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/ja/t05-order.jpg" alt="ローカルAIを選ぶ順番（PC、アプリ、モデル）の図" width="1280" height="640" loading="lazy">
+        <figcaption>順位より先に、PCに収まるかを見ます。</figcaption>
+      </figure>
+      <h2>ローカルAIとは</h2>
+      <p>手元のPCの中でAIを動かす使い方です。モデル（AIの本体）を入れたあとは、PCの中のAIとやりとりします。会話の内容を、クラウドのAIサービスに送らずに使えるのが特徴です（実際にどこへ送られるかは、使うツールの設定によります）。</p>
+      <h2>ステップ1：PCの性能を知る</h2>
+      <p>いちばん効くのは、GPUメモリです。モデルが収まれば速く、収まらないと遅くなったり、動かなかったりします。専用GPUがない（CPU内蔵のGPUだけの）PCでも、小さいモデルなら動かせますが、遅くなります。</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/ja/t02-gpumem.jpg" alt="タスクマネージャーでGPUメモリを確かめる手順の図" width="1280" height="420" loading="lazy">
+        <figcaption>GPUメモリの見かた。詳しくは<a href="../local-llm-model-vram/">モデルの選び方ガイド</a>へ。</figcaption>
+      </figure>
+      <h2 id="apps">ステップ2：アプリを選ぶ（やりたいこと別）</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">やりたいこと</th><th scope="col">候補</th><th scope="col">メモ</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">画面でモデルを探して、試したい</th><td>LM Studio、Ollama の公式アプリ</td><td>モデルの入手から会話までを、アプリの画面で行えます。最新の機能は各公式サイトで確認してください</td></tr>
+          <tr><th scope="row">ほかのツールやプログラムと連携したい</th><td>Ollama</td><td>細かい設定や連携向き。コマンドを使う場面があります</td></tr>
+          <tr><th scope="row">ブラウザの画面で、複数人で使いたい</th><td>Open WebUI など</td><td>サーバーに置く形が中心です。導入に Docker などが必要なことがあります</td></tr>
+          <tr><th scope="row">手元の文書（PDFなど）に質問したい</th><td>AnythingLLM、TemotoAI（Pro版の文書チャット）など</td><td>機能と使い方は、ツールごとに違います。<a href="../local-ai-pdf-chat/">PDFに質問する方法</a>も参照</td></tr>
+          <tr><th scope="row">日本語の文面づくりを、PCに合うモデルの自動選択つきで</th><td>TemotoAI（Windows）</td><td>メール・要約・議事録などのテンプレートつき。次の「TemotoAI とは」を参照</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box app-limits">
+        <p><strong>この表について（正直に）</strong></p>
+        <ul>
+          <li>網羅した一覧ではありません。開発者がすべてのツールを試したわけではありません。</li>
+          <li>TemotoAI は、このサイトの開発元の製品です。比較には偏りがありえます。向かない場合は、そう書きます。</li>
+          <li>各ツールの最新の機能・価格・対応環境は、公式サイトで確認してください。</li>
+        </ul>
+      </div>
+      <h2 id="models">ステップ3：モデルを選ぶ</h2>
+      <p>TemotoAI が標準で案内するのは、Gemma 系の3段階です。ほかにも、Qwen、Llama、Phi など、多くのモデルがあります。どれを選ぶ場合も、<strong>PCに収まる大きさ</strong>から選びます。</p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col"></th><th scope="col">モデル（Ollama）</th><th scope="col">ダウンロード</th><th scope="col">GPUメモリ・メモリの目安</th><th scope="col">向く使い方</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">軽量</th><td>gemma3:4b（Gemma 3 4B）</td><td>約3.4GB</td><td>専用GPUが少なめ、またはなしでも動かせる（遅くなる）</td><td>簡単な作業。計算や、文章の書き換えの指示は苦手</td></tr>
+          <tr><th scope="row">標準</th><td>gemma4:12b（Gemma 4 12B）</td><td>約8GB</td><td>GPUメモリ12GB以上、メモリ16GB以上</td><td>ふだん使い。込み入った依頼にも</td></tr>
+          <tr><th scope="row">高品質</th><td>gemma4:26b（Gemma 4 26B）</td><td>約16〜19GB</td><td>GPUメモリ24GB以上、メモリ32GB以上</td><td>賢さ重視。足りないと遅くなる、動かない</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box app-limits">
+        <p><strong>この目安について（正直に）</strong></p>
+        <ul>
+          <li>GPUメモリの数字（12GB・24GB）は、開発者が決めた初期値です。すべてのPCで測ったものではありません。</li>
+          <li>開発者のPC（GPUメモリ16GB・メモリ32GB）で確認できているのは、軽量と標準です。高品質は、十分に確認できていません。</li>
+          <li>モデルの利用条件は、それぞれの配布元に従います。</li>
+        </ul>
+      </div>
+      <h2>「ランキング」を見るときの注意</h2>
+      <p>モデルのランキングは便利ですが、そのまま選ぶと外れることがあります。見るときは、次の点を確かめてください。</p>
+      <ul>
+        <li><strong>いつの順位か</strong>: 新しいモデルが次々に出るため、順位は数週間で入れ替わります。公開日を見ます。</li>
+        <li><strong>何を測った順位か</strong>: 英語中心の試験の点数と、日本語で文面を作ったときの使い心地は、別のものです。</li>
+        <li><strong>PCに収まるか</strong>: 上位の大きなモデルは、数十GBのメモリを使うことがあります。収まらなければ、使えません。</li>
+        <li><strong>用途が合うか</strong>: プログラミング向き、文章向きなど、得意は分かれます。</li>
+      </ul>
+      <h2>用途別の早見表</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">用途</th><th scope="col">見るところ</th><th scope="col">目安</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">文面づくり・要約・翻訳</th><td>日本語の自然さ、PCに収まるか</td><td>ふだん使いは標準クラスから。軽量は、書き換えの指示が苦手です</td></tr>
+          <tr><th scope="row">手元の文書に質問</th><td>PDF・Word・Excelを読む機能があるか</td><td><a href="../local-ai-pdf-chat/">PDFに質問する方法</a></td></tr>
+          <tr><th scope="row">会話を外に出したくない</th><td>会話がどこに保存され、どこに送られるか</td><td><a href="../local-ai-confidential/">社外秘をChatGPTに入れたくないときの選択肢</a></td></tr>
+          <tr><th scope="row">まず無料で試したい</th><td>無料で使える範囲、導入の手間</td><td><a href="../local-ai-free-start/">ローカルAIを無料で始める方法</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>TemotoAI（てもとAI）とは</h2>
+      <p>TemotoAI は、Ollama をつないで使う Windows 用のチャットアプリです（Microsoft Store から入れます）。名前の「Temoto（てもと）」は「手元」から。<strong>手元のPCで動くAI</strong>、という意味です。「てもとAI」「手元AI」でも探せます。</p>
+      <ul>
+        <li>PCのGPUメモリとメモリを調べて、軽量・標準・高品質の3つからおすすめを出し、ボタン一つで入れられます。</li>
+        <li>メール、返信、日報、議事録、要約、校正、翻訳などの用途テンプレートを、空欄を書き換えるだけで使えます（無料）。</li>
+        <li>会話は PC の中に保存されます。会話の内容を、開発者のサーバーに送ることはありません。</li>
+      </ul>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/ja/s02-auto-model.jpg" alt="PCを診断して、合うモデルをおすすめする画面" width="1280" height="720" loading="lazy">
+        <figcaption>PCのGPUメモリとメモリを調べて、合うモデルをおすすめします。</figcaption>
+      </figure>
+      <h2>TemotoAI にできないこと（先にお伝えします）</h2>
+      <div class="note-box app-limits">
+        <ul>
+          <li>Windows 向けです。Mac・Linux・スマホでは使えません。</li>
+          <li>Ollama が別に必要です。モデルは数GB〜十数GBあり、最初に1回ダウンロードします。</li>
+          <li>AI の回答には誤りが含まれることがあります。重要な内容は、ご自身で確かめてください。</li>
+          <li>複数人で使う、サーバーに置く、といった使い方には向きません。</li>
+        </ul>
+      </div>
+      <h2>よくある質問</h2>
+      <div class="guide-faq">
+        <h3>結局、どれがいちばんおすすめですか？</h3>
+        <p>PCと用途で変わるため、1つには決められません。上の順番（PC → アプリ → モデル）で、条件に合うものを選んでください。</p>
+        <h3>無料で使えますか？</h3>
+        <p>TemotoAI の基本機能は無料で、期限なしです。Pro 版では、文書チャット・GPUの測定と最適化・自作テンプレート・会話の書き出し・モデル名の自由入力が加わります。</p>
+        <h3>MacやスマホでもローカルAIは使えますか？</h3>
+        <p>動かせるツールはありますが、このページでは扱いません。TemotoAI は Windows 向けです。</p>
+        <h3>古いPCや、専用GPUがないPCでも動きますか？</h3>
+        <p>軽量モデルなら動かせますが、遅くなります。</p>
+      </div>
+      <h2>関連ガイド</h2>
+      <ul>
+        <li><a href="../local-llm-model-vram/">ローカルLLMのモデルの選び方（GPUメモリ別）</a></li>
+        <li><a href="../ollama-gui-windows/">Ollama の GUI（Windows）の選び方</a></li>
+        <li><a href="../local-ai-free-start/">ローカルAIを無料で始める方法</a></li>
+        <li><a href="../local-ai-uses/">ローカルAIでできること</a></li>
+        <li><a href="../">TemotoAIの機能を見る</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>PCに合うモデルを、アプリに選んでもらう</h2>
+      <p>Microsoft Store から入れられます。無料版は期限なしです。</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=ja-jp&amp;gl=JP&amp;cid=ta_site_ja_recommended_v1">Microsoft Storeで入手（無料）</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="フッターナビゲーション">
+        <a href="../../">ホーム</a>
+        <a href="../../privacy/">プライバシー</a>
+        <a href="../../support/">サポート</a>
+        <a href="../">TemotoAI</a>
+        <a href="../../../en/temotoai/local-ai-recommended/">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

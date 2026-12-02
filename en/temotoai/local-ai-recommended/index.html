@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Best Local AI for Windows: Choosing by PC Specs and Use | TemotoAI</title>
+  <meta name="description" content="Choosing a local AI by PC specs and use, instead of a ranking: the order to decide in (PC, app, model), guides for apps and models, and caveats, including what we have not verified.">
+  <link rel="canonical" href="https://plaindocktools.com/en/temotoai/local-ai-recommended/">
+  <link rel="alternate" hreflang="ja" href="https://plaindocktools.com/ja/temotoai/local-ai-recommended/">
+  <link rel="alternate" hreflang="en" href="https://plaindocktools.com/en/temotoai/local-ai-recommended/">
+  <link rel="alternate" hreflang="x-default" href="https://plaindocktools.com/en/temotoai/local-ai-recommended/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Best Local AI for Windows: Choosing by PC Specs and Use | TemotoAI">
+  <meta property="og:description" content="Choosing a local AI by PC specs and use, instead of a ranking: the order to decide in (PC, app, model), guides for apps and models, and caveats, including what we have not verified.">
+  <meta property="og:url" content="https://plaindocktools.com/en/temotoai/local-ai-recommended/">
+  <link rel="stylesheet" href="../../../assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="../../" aria-label="PlainDock Tools home">
+        <img class="brand-logo" src="../../../assets/plaindock-tools-logo-horizontal.png" alt="PlainDock Tools">
+      </a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="Site navigation">
+          <a href="../../">Home</a>
+          <a href="../../privacy/">Privacy</a>
+          <a href="../../support/">Support</a>
+          <select class="app-select" aria-label="Apps" onchange="if (this.value) window.location.href = this.value;">
+            <option value="">Apps</option>
+            <option value="../../activememo/">ActiveMemo</option>
+            <option value="../" selected>TemotoAI</option>
+          </select>
+        </nav>
+        <div class="language-switch" aria-label="Language switcher">
+          <span aria-current="true">English</span>
+          <a href="../../../ja/temotoai/local-ai-recommended/" aria-label="View this page in Japanese">日本語</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">TemotoAI guide</p>
+        <h1>Choosing a local AI on Windows: by PC specs and by use</h1>
+        <p class="lead">If you searched for "best local AI" or a ranking: this page has no ranking. Models change constantly, and even the same model feels different depending on whether it fits your PC. Instead, here is the order to decide in and a quick guide by situation.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=en-us&amp;gl=US&amp;cid=ta_site_en_recommended_v1">Get it on Microsoft Store (free)</a>
+          <a class="button button-secondary" href="#order">See the order</a>
+        </div>
+      </div>
+      <div class="hero-logo-card" aria-hidden="true">
+        <img class="hero-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-content">
+    <article class="policy-card guide-card">
+      <p class="guide-updated">Last updated: December 2, 2026</p>
+      <h2 id="order">In short: decide in three steps</h2>
+      <p>Decide in this order: <strong>your PC, then the app, then the model</strong>. If you start from model popularity or rankings, it may not fit your PC, and it can be slow or fail to run.</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/en/t05-order.jpg" alt="Chart of the order to choose a local AI: PC, app, model" width="1280" height="750" loading="lazy">
+        <figcaption>Check whether it fits your PC before any ranking.</figcaption>
+      </figure>
+      <h2>What is a local AI?</h2>
+      <p>It means running AI on your own PC. After you install a model (the AI itself), you talk to the AI on your PC. The point is that you can use it without sending your conversations to a cloud AI service (where they actually go depends on the tool and its settings).</p>
+      <h2>Step 1: know your PC</h2>
+      <p>GPU memory matters most. A model that fits runs fast, and one that does not can be slow or fail to run. A PC without a dedicated GPU (only the CPU's built-in graphics) can run small models, but slowly.</p>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/en/t02-gpumem.jpg" alt="Steps to check GPU memory in Task Manager" width="1280" height="530" loading="lazy">
+        <figcaption>How to check your GPU memory. See the <a href="../local-llm-model-vram/">model guide</a> for details.</figcaption>
+      </figure>
+      <h2 id="apps">Step 2: choose an app (by what you want to do)</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">You want to</th><th scope="col">Candidates</th><th scope="col">Notes</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Browse models on screen and try them</th><td>LM Studio, the official Ollama app</td><td>Both let you get a model and chat in an app. Check each official site for current features</td></tr>
+          <tr><th scope="row">Connect with other tools or programs</th><td>Ollama</td><td>Suited to fine settings and integration. Sometimes uses commands</td></tr>
+          <tr><th scope="row">Use it in a browser, with several people</th><td>Open WebUI and similar</td><td>Mostly hosted on a server. Setup can need Docker or similar</td></tr>
+          <tr><th scope="row">Ask questions about your own files (PDFs, etc.)</th><td>AnythingLLM, TemotoAI (Document chat in Pro), and others</td><td>Features differ by tool. See also <a href="../local-ai-pdf-chat/">asking questions about PDFs</a></td></tr>
+          <tr><th scope="row">Write in Japanese, with a model picked for your PC</th><td>TemotoAI (Windows)</td><td>Comes with templates for emails, summaries, minutes and more. See "What is TemotoAI" below</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box app-limits">
+        <p><strong>About this table (honestly)</strong></p>
+        <ul>
+          <li>It is not a complete list. The developer has not tried every tool.</li>
+          <li>TemotoAI is made by the developer of this site, so the comparison may be biased. Where it does not fit, we say so.</li>
+          <li>Check each official site for current features, prices and supported environments.</li>
+        </ul>
+      </div>
+      <h2 id="models">Step 3: choose a model</h2>
+      <p>TemotoAI recommends three Gemma-based levels by default. There are many other models, such as Qwen, Llama and Phi. Whichever you choose, pick one <strong>that fits your PC</strong>.</p>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col"></th><th scope="col">Model (Ollama)</th><th scope="col">Download</th><th scope="col">GPU memory / RAM guide</th><th scope="col">Good for</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Light</th><td>gemma3:4b (Gemma 3 4B)</td><td>about 3.4 GB</td><td>Works with little or no dedicated GPU (slower)</td><td>Simple tasks. Weak at math and at instructions to rewrite text</td></tr>
+          <tr><th scope="row">Standard</th><td>gemma4:12b (Gemma 4 12B)</td><td>about 8 GB</td><td>12 GB+ GPU memory, 16 GB+ RAM</td><td>Everyday use, including more involved requests</td></tr>
+          <tr><th scope="row">High quality</th><td>gemma4:26b (Gemma 4 26B)</td><td>about 16–19 GB</td><td>24 GB+ GPU memory, 32 GB+ RAM</td><td>Maximum quality. Slow or may fail without enough memory</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note-box app-limits">
+        <p><strong>About this guide (honestly)</strong></p>
+        <ul>
+          <li>The GPU memory numbers (12 GB and 24 GB) are initial values chosen by the developer. They are not measured on every PC.</li>
+          <li>On the developer's PC (16 GB GPU memory, 32 GB RAM), the light and standard models have been checked. The high-quality model has not been checked well.</li>
+          <li>The terms of use for models follow their respective distributors.</li>
+        </ul>
+      </div>
+      <h2>When you read a ranking</h2>
+      <p>Model rankings are useful, but choosing straight from one can go wrong. Check these points.</p>
+      <ul>
+        <li><strong>When it was made</strong>: new models keep appearing, and rankings change within weeks. Look at the date.</li>
+        <li><strong>What it measures</strong>: scores on English-centered tests are not the same as how a model feels when writing Japanese documents.</li>
+        <li><strong>Whether it fits your PC</strong>: large top-ranked models can use tens of GB of memory. If it does not fit, you cannot use it.</li>
+        <li><strong>Whether it suits your use</strong>: some are better at programming, others at writing.</li>
+      </ul>
+      <h2>Quick guide by use</h2>
+      <div class="guide-table-wrap">
+        <table class="guide-table">
+          <thead><tr><th scope="col">Use</th><th scope="col">What to look at</th><th scope="col">Guide</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Writing, summarizing, translating</th><td>Natural Japanese, and whether it fits your PC</td><td>Start from a standard-level model for everyday use. The light model is weak at rewriting instructions</td></tr>
+          <tr><th scope="row">Questions about your files</th><td>Whether it reads PDF, Word and Excel</td><td><a href="../local-ai-pdf-chat/">Asking questions about PDFs</a></td></tr>
+          <tr><th scope="row">Keeping conversations off the cloud</th><td>Where conversations are stored and sent</td><td><a href="../local-ai-confidential/">Local AI for confidential material</a></td></tr>
+          <tr><th scope="row">Trying it for free first</th><td>What is free, and how hard setup is</td><td><a href="../local-ai-free-start/">Starting a local AI for free</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>What is TemotoAI?</h2>
+      <p>TemotoAI is a Windows chat app that connects to Ollama (get it from the Microsoft Store). The name "Temoto" (てもと) comes from the Japanese word 手元, "at hand": <strong>AI that runs on the PC in front of you</strong>.</p>
+      <ul>
+        <li>It checks your GPU memory and RAM, recommends one of three levels (light, standard, high quality), and installs it with one button.</li>
+        <li>Templates for emails, replies, daily reports, minutes, summaries, proofreading and translation: change the blanks and send (free).</li>
+        <li>Conversations are stored on your PC. They are not sent to the developer's servers.</li>
+      </ul>
+      <figure class="guide-figure">
+        <img src="../../../assets/figures/en/s02-auto-model.jpg" alt="Screen that checks your PC and recommends a model" width="1280" height="720" loading="lazy">
+        <figcaption>TemotoAI checks your PC's GPU memory and RAM and recommends a model.</figcaption>
+      </figure>
+      <h2>What TemotoAI cannot do (up front)</h2>
+      <div class="note-box app-limits">
+        <ul>
+          <li>Windows only. It does not run on Mac, Linux or phones.</li>
+          <li>Ollama is required separately. Models are a few GB to over ten GB and are downloaded once.</li>
+          <li>AI answers can contain mistakes. Check anything important yourself.</li>
+          <li>It is not suited to use by several people or to hosting on a server.</li>
+        </ul>
+      </div>
+      <h2>FAQ</h2>
+      <div class="guide-faq">
+        <h3>So which one is best?</h3>
+        <p>It depends on your PC and your use, so there is no single answer. Decide in the order above (PC, app, model).</p>
+        <h3>Is it free?</h3>
+        <p>TemotoAI's basic features are free with no time limit. Pro adds document chat, GPU measurement and tuning, custom templates, conversation export and free model-name entry.</p>
+        <h3>Can I use a local AI on a Mac or phone?</h3>
+        <p>There are tools that run there, but this page does not cover them. TemotoAI is for Windows.</p>
+        <h3>Does it work on an old PC or one without a dedicated GPU?</h3>
+        <p>The light model runs, but slowly.</p>
+      </div>
+      <h2>Related guides</h2>
+      <ul>
+        <li><a href="../local-llm-model-vram/">Choosing a local LLM model by GPU memory</a></li>
+        <li><a href="../ollama-gui-windows/">Choosing an Ollama GUI for Windows</a></li>
+        <li><a href="../local-ai-free-start/">Starting a local AI for free</a></li>
+        <li><a href="../local-ai-uses/">What a local AI can do</a></li>
+        <li><a href="../">See TemotoAI features</a></li>
+      </ul>
+    </article>
+
+    <section class="guide-cta">
+      <h2>Let the app pick a model for your PC</h2>
+      <p>Get it from the Microsoft Store. The free version has no time limit.</p>
+      <a class="button button-primary" href="https://apps.microsoft.com/detail/9n6s03xmx595?hl=en-us&amp;gl=US&amp;cid=ta_site_en_recommended_v1">Get it on Microsoft Store (free)</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="../../../assets/plaindock-tools-mark.png" alt="">
+        <span>&copy; 2026 PlainDock Tools</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="../../">Home</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../support/">Support</a>
+        <a href="../">TemotoAI</a>
+        <a href="../../../ja/temotoai/local-ai-recommended/">日本語</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
